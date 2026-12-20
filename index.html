@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ryan Allen – Portfolio</title>
+<meta name="description" content="Personal portfolio of a web developer who also edits video in Premiere Pro and edits photos. Sections for websites, graphics, videos and photos, navigated by a video-editing timeline with colored clips and a playhead that follows scrolling.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E🎬%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="bar" id="bar" aria-label="Jump to section">
+  <div class="lane"><a class="clip w" href="#websites" data-s="websites">Websites</a><a class="clip g" href="#graphics" data-s="graphics">Graphics</a><a class="clip v" href="#video" data-s="video">Video</a><a class="clip p" href="#photos" data-s="photos">Photos</a><span class="head" id="bhead"></span></div>
+</nav>
+
+<header class="hero"><div class="wrap">
+  <h1>Ryan<br>Allen</h1>
+  <p class="lede">Hi there, and <strong>welcome to my poftfolio.</strong> I like to think of myself as a jack of all trades; blending creativity and technical ability into my work. My main focus is creating visually appealing and user-friendly websites but I also enjoy photography, videography, and editing. When creating, I aim for all of my work to either solve a problem or tell a story.</p>
+  <div class="timeline" id="tl" role="navigation" aria-label="Portfolio sections">
+    <div class="ruler" aria-hidden="true"><span>00:00</span><span>00:15</span><span>00:30</span><span>00:45</span><span>01:00</span></div>
+    <div class="track"><b>W1</b><div class="lane"><a class="clip w c4" href="#websites">Websites</a><a class="clip w c5" href="#websites">Code</a></div></div>
+    <div class="track"><b>G1</b><div class="lane"><a class="clip g c6" href="#graphics">Graphics</a></div></div>
+    <div class="track"><b>V1</b><div class="lane"><a class="clip v c1" href="#video">Video</a><a class="clip v c2" href="#video">Reels</a><span class="head" aria-hidden="true"></span></div></div>
+    <div class="track"><b>P1</b><div class="lane"><a class="clip p c3" href="#photos">Photos</a></div></div>
+  </div>
+</div></header>
+
+<main class="wrap">
+  <section id="websites" class="sec-w">
+    <h2>Websites</h2>
+    <p class="sub">Projects I’ve designed and built.</p>
+    <div class="site"><div><h3>Tiny Tracker</h3><small>HTML, CSS, JavaScript, JSON, Firebase</small><p>A full-stack web app for tracking a child’s development from birth to age 5, based on CDC milestone guidelines. Browse milestones by age and category, with accounts for logging in. I designed the logo from scratch in Adobe Illustrator and Photoshop.</p><a class="lnk" href="https://tiny-tracker-23bee.web.app/" target="_blank" rel="noopener">Visit site</a></div><div><div class="browser"><div class="chrome"><i></i><i></i><i></i><span>tiny-tracker-23bee.web.app</span></div><img src="assets/tiny-tracker-home.jpg" width="1400" height="754" alt="Tiny Tracker home page: headline “Track Your Child’s Milestones with Confidence” over a photo of a child playing, with a Start Tracking Now button"><img src="assets/tiny-tracker-milestones.jpg" width="1400" height="758" alt="Tiny Tracker milestones page with columns for birth to 2 months, 4 to 6 months and 6 to 9 months, each split into social, language, cognitive and movement milestones" hidden></div><div class="tabs"><button type="button" aria-pressed="true">Home</button><button type="button" aria-pressed="false">Milestones</button></div></div></div>
+    <div class="site"><div><h3>The Comic Vault</h3><small>HTML, CSS, JavaScript, jQuery, JSON</small><p>An online comic shop for Marvel and DC books and collectibles, with a product catalog, a working cart that adds up tax and shipping, and a light and dark mode toggle. It started as a class project and became a passion project. I designed the logo from scratch in Adobe Illustrator and Photoshop.</p><a class="lnk" href="https://ryana9921.github.io/The-Comic-Vault/" target="_blank" rel="noopener">Visit site</a></div><div><div class="browser"><div class="chrome"><i></i><i></i><i></i><span>ryana9921.github.io/The-Comic-Vault</span></div><img src="assets/comic-vault-home.jpg" width="1400" height="758" alt="The Comic Vault home page with a tabbed Who We Are panel over a purple and orange gradient"><img src="assets/comic-vault-shop.jpg" width="1400" height="756" alt="The Comic Vault Marvel Comics catalog with cover art, prices and Add to cart buttons" hidden><img src="assets/comic-vault-cart.jpg" width="1400" height="755" alt="The Comic Vault shopping cart showing one item with subtotal, tax, shipping and total" hidden></div><div class="tabs"><button type="button" aria-pressed="true">Home</button><button type="button" aria-pressed="false">Shop</button><button type="button" aria-pressed="false">Cart</button></div></div></div>
+  </section>
+
+  <section id="graphics" class="sec-g">
+    <h2>Graphics</h2>
+    <p class="sub">Designs I made in Adobe Photoshop and Adobe Illustrator </p>
+    <div class="gfx">
+      <figure class="shot"><img src="assets/graphic-in-photoshop-derwin-james-jr.jpg" width="1600" height="900" alt="Graphic of Los Angeles Chargers safety Derwin James Jr., number 33, with lightning bolts and storm clouds on a black background" loading="lazy"><figcaption>Graphic in Photoshop: Derwin James Jr. #33, Los Angeles Chargers</figcaption></figure>
+      <figure class="shot"><img src="assets/poster-in-photoshop-justin-herbert-10.jpg" width="776" height="1200" alt="Poster of Los Angeles Chargers quarterback Justin Herbert in a light blue uniform rolling out with the ball, lightning above him, the lines See the Lightning and Feel the Thunder, and a Nike Just Do It logo" loading="lazy"><figcaption>Poster in Photoshop: Justin Herbert #10, Los Angeles Chargers</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="video" class="sec-v">
+    <h2>Video</h2>
+    <p class="sub">Video edits I created for class projects</p>
+    <div class="vids">
+      <!-- Swap the placeholder for a poster image and set the href to your video link -->
+      <div><div class="frame"><iframe src="https://player.vimeo.com/video/1073016155?dnt=1" title="Game Changer" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><h3>Game Changer</h3><p>A hype video of my brother-in-law, a Special Olympics gold medalist, playing basketball. I wanted it to stir emotion by showing the hard work and dedication behind the game, in practice and away from it. 
+      <br><br>Song - “Start a Riot” by DUCKWRTH and Shaboozey 
+      <br>Edited in Premiere Pro
+      <br>Audio from Damian Lillard and Devin Booker, both Special Olympics ambassadors.</p><a class="lnk" href="https://vimeo.com/1073016155" target="_blank" rel="noopener">Open on Vimeo</a></div>
+      <div class="reel"><video controls playsinline preload="metadata" width="720" height="1280" poster="assets/tiki-vicks-reel-poster.jpg" src="assets/tiki-vicks-reel.mp4" aria-label="Vertical reel of cocktails and bar shots"></video><h3>Tiki Vicks social media reel</h3><p>A short vertical social media reel of cocktails and bar shots, made for the Tiki Vicks class project.
+      <br><br> Edited in Adobe Premiere Pro
+      </p></div>
+    </div>
+  </section>
+
+  <section id="photos" class="sec-p">
+    <h2>Photos</h2>
+    <p class="sub">Photos I took and edited using Adobe Photoshop.</p>
+    <div class="sheet">
+      <figure class="shot"><img src="assets/mt-shasta-from-the-shore.jpg" width="1600" height="1150" alt="Mt. Shasta rising over pine forest and deep blue lake water" loading="lazy"><figcaption>Mt. Shasta from the shore</figcaption></figure>
+      <figure class="shot"><img src="assets/last-light-on-the-kelp.jpg" width="1200" height="1600" alt="Sunset over the ocean with kelp and footprints on the sand" loading="lazy"><figcaption>Last light on the kelp</figcaption></figure>
+      <figure class="shot"><img src="assets/out-on-the-water.jpg" width="1600" height="1200" alt="Two fishing kayaks on a lake with Mt. Shasta behind" loading="lazy"><figcaption>Out on the water</figcaption></figure>
+      <figure class="shot"><img src="assets/the-cove-at-sunset.jpg" width="1600" height="1200" alt="Orange sunset over a rocky cove with two silhouettes on the beach" loading="lazy"><figcaption>The cove at sunset</figcaption></figure>
+      <figure class="shot"><video src="assets/the-cove-in-motion.mp4" width="960" height="720" muted loop autoplay playsinline aria-label="Short looping clip of the sun setting over the cove"></video><figcaption>The cove, in motion</figcaption></figure>
+      <figure class="shot"><img src="assets/bridge-on-the-lake.jpg" width="1600" height="1200" alt="Mt. Shasta behind a forested lake shore with an arched bridge" loading="lazy"><figcaption>Bridge on the lake</figcaption></figure>
+      <figure class="shot"><img src="assets/gull-at-sunset.jpg" width="750" height="1334" alt="A gull silhouetted on wet sand at sunset" loading="lazy"><figcaption>Gull at sunset</figcaption></figure>
+      <figure class="shot"><img src="assets/sun-through-the-haze.jpg" width="1600" height="1068" alt="Edited sunset with a glowing sun over dark waves and a rock silhouette" loading="lazy"><figcaption>Sun through the haze</figcaption></figure>
+      <figure class="shot"><img src="assets/misty-shoreline-at-golden-hour.jpg" width="1600" height="1600" alt="Edited square photo of surf and rocks with silhouetted trees in warm golden mist" loading="lazy"><figcaption>Misty shoreline at golden hour</figcaption></figure>
+      <figure class="shot"><img src="assets/tilted-horizon-at-dusk.jpg" width="1600" height="1600" alt="Edited square photo of a tilted horizon with a glowing orange and blue sunset above footprints in wet sand" loading="lazy"><figcaption>Tilted horizon at dusk</figcaption></figure>
+      <figure class="shot"><img src="assets/san-francisco-in-black-and-white.jpg" width="1600" height="1066" alt="Black and white view over the San Francisco skyline with a tall glass tower rising above the buildings" loading="lazy"><figcaption>San Francisco in black and white</figcaption></figure>
+      <figure class="shot"><img src="assets/sf-skyline-heavy-clouds.jpg" width="1600" height="1066" alt="San Francisco skyline under dark, heavy clouds at dusk" loading="lazy"><figcaption>SF skyline, heavy clouds</figcaption></figure>
+      <figure class="shot"><img src="assets/golden-hour-wedding-portrait.jpg" width="1068" height="1600" alt="A couple kissing on a lawn in warm evening light in front of a brick building with a dome" loading="lazy"><figcaption>Golden hour wedding portrait</figcaption></figure>
+      
+    </div>
+    <div class="gal2"><h3>Straight from the camera</h3><p class="sub">Unedited shots, so you can see where the edits start.</p>
+    <div class="sheet">
+      <figure class="shot"><img src="assets/dusk-over-the-harbor.jpg" width="1334" height="750" alt="Pink and orange dusk sky over a harbor, pier and parking lot lights" loading="lazy"><figcaption>Dusk over the harbor</figcaption></figure>
+      <figure class="shot"><img src="assets/sun-on-wet-sand.jpg" width="750" height="1334" alt="Tilted view of the sun glittering on shallow ocean water" loading="lazy"><figcaption>Sun on wet sand</figcaption></figure>
+      <figure class="shot"><img src="assets/crown-royal-purple-light.jpg" width="1600" height="1068" alt="Close-up of a frosted glass of dark drink and ice lit in purple and blue" loading="lazy"><figcaption>Crown Royal, purple light</figcaption></figure>
+      <figure class="shot"><img src="assets/two-glasses-blue-and-magenta.jpg" width="1600" height="1068" alt="Two glasses of dark drink against a brick wall lit blue and magenta" loading="lazy"><figcaption>Two glasses, blue and magenta</figcaption></figure>
+      <figure class="shot"><img src="assets/beer-flight-wide.jpg" width="1600" height="1200" alt="Four goblets of beer lined up on a walnut bar in front of dark slate tile" loading="lazy"><figcaption>Beer flight, wide</figcaption></figure>
+      <figure class="shot"><img src="assets/dark-pour.jpg" width="1600" height="1200" alt="Close-up of a dark beer in a cut-glass goblet with lighter pours behind it" loading="lazy"><figcaption>Dark pour</figcaption></figure>
+      <figure class="shot"><img src="assets/amber-pour.jpg" width="1600" height="1200" alt="Close-up of an amber beer in a cut-glass goblet with darker pours behind it" loading="lazy"><figcaption>Amber pour</figcaption></figure>
+      <figure class="shot"><img src="assets/two-samples.jpg" width="1600" height="1200" alt="Two goblets of golden beer on a walnut board beside eucalyptus sprigs" loading="lazy"><figcaption>Two samples</figcaption></figure>
+      <figure class="shot"><img src="assets/close-on-the-pour.jpg" width="1600" height="1200" alt="Close-up of two goblets of golden beer with tiny bubbles rising" loading="lazy"><figcaption>Close on the pour</figcaption></figure>
+      <figure class="shot"><img src="assets/low-sun-over-the-surf.jpg" width="1600" height="1067" alt="Pale orange sunset with the sun low over waves and rocks" loading="lazy"><figcaption>Low sun over the surf</figcaption></figure>
+      <figure class="shot"><img src="assets/fishing-rods-at-sunset.jpg" width="1600" height="1067" alt="Two fishing rods planted in the sand at sunset beside the surf" loading="lazy"><figcaption>Fishing rods at sunset</figcaption></figure>
+      <figure class="shot"><img src="assets/walking-the-shoreline.jpg" width="1600" height="1067" alt="Two people walking along a bright, hazy beach at sunset" loading="lazy"><figcaption>Walking the shoreline</figcaption></figure>
+      <figure class="shot"><img src="assets/sf-skyline-foggy.jpg" width="1600" height="1066" alt="San Francisco skyline under a flat grey fog" loading="lazy"><figcaption>SF skyline, foggy</figcaption></figure>
+      
+    </div></div>
+  </section>
+</main>
+
+<footer class="wrap"><span>Ryan Allen, Colfax, California</span><a href="https://github.com/RyanA9921">github.com/RyanA9921</a></footer>
+
+<div class="lb" id="lb" role="dialog" aria-label="Photo viewer"><button type="button" id="lbx" aria-label="Close">×</button><img alt=""></div>
+<script src="script.js"></script>
+</body>
+</html>
